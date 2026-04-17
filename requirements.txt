@@ -27,7 +27,7 @@ langchain==0.2.16
 langchain-classic==1.0.2
 langchain-community==0.2.16
 langchain-core==0.2.43
-langchain-openai==0.1.22
+langchain-openai==1.1.14
 langchain-text-splitters==0.2.4
 langgraph==1.0.10
 langgraph-checkpoint==4.0.1
