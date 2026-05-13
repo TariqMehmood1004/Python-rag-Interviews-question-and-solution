@@ -24,7 +24,7 @@ jiter==0.13.0
 jsonpatch==1.33
 jsonpointer==3.0.0
 langchain==0.2.16
-langchain-classic==1.0.2
+langchain-classic==1.0.7
 langchain-community==0.2.16
 langchain-core==0.2.43
 langchain-openai==0.1.22
